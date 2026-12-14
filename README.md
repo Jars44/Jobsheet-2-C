@@ -2,31 +2,26 @@
 
 > **Repo Tugas Sekolah**
 >
-> Repo ini berisi pekerjaan tugas sekolah dan dikelola terutama untuk keperluan coursework/pembelajaran, bukan untuk penggunaan produksi.
+> Repo ini dibuat untuk keperluan tugas sekolah dan dikelola terutama untuk coursework/pembelajaran, bukan untuk penggunaan produksi.
 
 ## Deskripsi
 
-Proyek ini adalah tugas Jobsheet 2 berbahasa C# dalam bentuk aplikasi konsol
-(.NET 8). Program meminta pengguna memasukkan angka secara berulang, lalu
-menampilkan apakah angka tersebut genap atau ganjil. Loop berhenti ketika
-pengguna mengetik `stop`.
+Repo ini berisi tugas Jobsheet 2 berbahasa C# yang dibuat sebagai aplikasi konsol untuk .NET 8. Isinya mencakup file solution, file project, dan program yang memeriksa bilangan genap atau ganjil dari input pengguna sampai pengguna mengetik `stop`.
 
 ## Isi Proyek
 
-- `Jobsheet 2 C#.sln` — file Visual Studio solution yang memuat project
-  `Jobsheet 2 C#`.
-- `Jobsheet 2 C#/Jobsheet 2 C#.csproj` — file project C# bertarget
-  `net8.0` dengan output type `Exe`.
-- `Jobsheet 2 C#/Program.cs` — entry point aplikasi konsol. File ini berisi
-  loop input angka sampai pengguna mengetik `stop`, pemeriksaan
-  `angka % 2 == 0`, dan pesan hasil genap/ganjil untuk setiap input.
-- File governance open-source di root repo: `LICENSE`, `CONTRIBUTING.md`,
-  `CODE_OF_CONDUCT.md`, `SECURITY.md`, dan
-  `.github/PULL_REQUEST_TEMPLATE.md`.
+- `Jobsheet 2 C#.sln`: file solution Visual Studio untuk project `Jobsheet 2 C#`.
+- `Jobsheet 2 C#/Jobsheet 2 C#.csproj`: file project C# bertarget `net8.0` dengan output type `Exe`.
+- `Jobsheet 2 C#/Program.cs`: titik masuk aplikasi konsol berisi perulangan input angka sampai pengguna mengetik `stop`, pemeriksaan `angka % 2 == 0`, dan pesan hasil genap/ganjil untuk setiap angka yang dimasukkan.
+- `LICENSE`: berkas lisensi MIT proyek ini.
+- `CONTRIBUTING.md`: panduan kontribusi untuk repo ini.
+- `CODE_OF_CONDUCT.md`: kode etik interaksi di repo ini.
+- `SECURITY.md`: kebijakan keamanan repo ini.
+- `.github/PULL_REQUEST_TEMPLATE.md`: templat checklist untuk pull request.
 
 ## Struktur Proyek
 
-```
+```text
 .
 ├── .github/
 │   └── PULL_REQUEST_TEMPLATE.md
@@ -45,19 +40,17 @@ pengguna mengetik `stop`.
 
 ## Cara Menjalankan
 
-Prasyarat: .NET SDK yang mendukung target `net8.0` (sesuai
-`Jobsheet 2 C#.csproj`).
+Prasyarat: .NET SDK dengan dukungan target `net8.0`, sesuai isi `Jobsheet 2 C#.csproj`.
 
-Dari root repo:
+Jalankan perintah berikut dari root repo:
 
 ```bash
 dotnet build
 dotnet run --project "Jobsheet 2 C#/Jobsheet 2 C#.csproj"
 ```
 
-Setelah program berjalan, masukkan sebuah angka untuk melihat hasil
-genap/ganjil, atau ketik `stop` untuk keluar.
+Setelah program berjalan, masukkan satu angka untuk melihat hasil genap/ganjil, atau ketik `stop` untuk keluar.
 
 ## Lisensi
 
-Repo ini dilisensikan di bawah [MIT License](LICENSE).
+Lisensi proyek ini adalah MIT. Baca berkas [LICENSE](LICENSE) untuk isi lengkapnya.

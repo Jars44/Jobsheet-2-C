@@ -1,7 +1,7 @@
-# Security Policy
+# Kebijakan Keamanan
 
-Repo ini adalah tugas sekolah (coursework), bukan software produksi.
+Repo ini berisi tugas sekolah dan bukan perangkat lunak produksi.
 
-- Jangan membuka issue publik yang berisi secrets, credentials, atau detail exploit.
+- Jangan membuka issue publik yang berisi rahasia, kredensial, atau detail exploit.
 - Laporkan kerentanan secara privat kepada pemilik repo melalui profil GitHub.
-- Hanya branch default yang didukung.
+- Hanya branch default yang mendapat dukungan.
